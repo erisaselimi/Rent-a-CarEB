@@ -37,3 +37,74 @@
 
         </div>
     </header>
+
+     <main>
+
+        <section class="page-title">
+            <h1>Na kontakto</h1>
+            <p>Plotëso formularin për të na dërguar mesazhin.</p>
+        </section>
+
+        <section class="container">
+
+            <div class="panel">
+
+                <form class="form-grid" data-demo-form>
+
+                    <div class="field">
+                        <label for="cname">Emri dhe mbiemri</label>
+                        <input
+                            id="cname"
+                            name="name"
+                            type="text"
+                            placeholder="Shkruaj emrin"
+                            required
+                        >
+                    </div>
+
+                    <div class="field">
+                        <label for="cemail">Email</label>
+                        <input
+                            id="cemail"
+                            name="email"
+                            type="email"
+                            placeholder="emri@email.com"
+                            required
+                        >
+                    </div>
+
+                    <div class="field full">
+                        <label for="topic">Tema</label>
+
+                        <select id="topic" name="topic" required>
+                            <option value="">Zgjedh temën</option>
+                            <option>Informata për automjetet</option>
+                            <option>Çmimet dhe rezervimi</option>
+                            <option>Tjetër</option>
+                        </select>
+                    </div>
+
+                    <div class="field full">
+                        <label for="message">Mesazhi</label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            required
+                        ></textarea>
+                    </div>
+
+                    <div class="field full">
+                        <button class="btn" type="submit">
+                            Dërgo mesazhin
+                        </button>
+
+                        <p class="notice" role="status"></p>
+                    </div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
