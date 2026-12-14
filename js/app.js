@@ -55,4 +55,27 @@ document.addEventListener('DOMContentLoaded', () => {
 
     });
 
-    
+    // VALIDIMI I FORMULARËVE
+    document.querySelectorAll('form[data-demo-form]').forEach(form => {
+
+        form.addEventListener('submit', event => {
+
+            event.preventDefault();
+
+            if (!form.reportValidity()) return;
+
+            const notice = form.querySelector('.notice');
+
+            if (notice) {
+
+                notice.textContent = 'Formulari u kontrollua me sukses (demonstrim i Fazës 1).';
+
+                notice.classList.add('show');
+
+            }
+
+        });
+
+    });
+
+});
