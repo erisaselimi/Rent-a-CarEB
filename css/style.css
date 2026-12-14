@@ -497,3 +497,66 @@ textarea {
   display: block;
 }
 
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 800px) {
+
+    .nav-wrap {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .nav-wrap nav ul {
+        gap: 12px;
+    }
+
+    .split {
+        flex-direction: column;
+    }
+
+    .hero-inner {
+        padding: 65px 22px;
+    }
+
+    .slide img {
+        height: 280px;
+    }
+}
+
+
+@media (max-width: 520px) {
+
+    nav ul {
+        gap: 9px 14px;
+    }
+
+    .nav-wrap {
+        padding: 12px 16px;
+    }
+
+    .nav-auth {
+        width: 100%;
+    }
+
+    .nav-auth .btn {
+        flex: 1;
+    }
+
+    .container {
+        padding: 34px 16px;
+    }
+
+    .page-title {
+        padding: 36px 16px;
+    }
+
+    .slide img {
+        height: 220px;
+    }
+
+    .footer-inner {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}
