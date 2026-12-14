@@ -402,3 +402,98 @@ label {
     font-weight: 700;
     font-size: .92rem;
 }
+
+input,select,textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #d6dde6;
+  border-radius: 9px;
+  font: inherit;
+  background: white;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #1769aa35;
+  border-color: var(--blue);
+}
+
+textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+.form-note {
+  font-size: .9rem;
+}
+
+/* AUTH PAGES (LOGIN & REGISTER) */
+.auth-wrap {
+  max-width: 540px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+.auth-wrap .panel h1 {
+  font-size: 2rem;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.auth-form .field {
+  flex: auto;
+}
+
+/* FOOTER & NOTICE */
+.site-footer {
+  background: var(--navy);
+  color: white;
+  padding: 30px 22px;
+}
+
+.footer-inner {
+  max-width: 1160px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.site-footer p {
+  color: #cbd4e1;
+  margin: 0;
+}
+
+.footer-links {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: #e8edf5;
+}
+
+.footer-links a:hover {
+  color: var(--gold);
+}
+
+.notice {
+  padding: 12px 14px;
+  border-radius: 9px;
+  background: #edf5ff;
+  color: #174d7a;
+  display: none;
+}
+
+.notice.show {
+  display: block;
+}
+
